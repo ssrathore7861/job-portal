@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Details</title>
+</head>
+<body>
+  <h1><%= job.jobdegination %> at <%= job.companyname %></h1>
+  <p>Location: <%= job.joblocation %></p>
+  <p>Salary: <%= job.salary %></p>
+  <p>Deadline: <%= job.applyby %></p>
+  <p>Skills Required: <%= job.skillsrequired.join(", ") %></p>
+  <p>Openings: <%= job.numberofopenings %></p>
+
+  <h2>Applicants</h2>
+  <ul>
+    <% job.applicants.forEach(applicant => { %>
+      <li><%= applicant.name %> - <%= applicant.email %></li>
+    <% }) %>
+  </ul>
+
+  <a href="/jobs">Back to Job Listings</a>
+</body>
+</html>

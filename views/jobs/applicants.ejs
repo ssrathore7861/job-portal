@@ -1,0 +1,30 @@
+<%- include('../partials/header') %>
+
+<h2>Applicants for <%= job.jobdegination %> at <%= job.companyname %></h2>
+
+<% if (job.applicants.length === 0) { %>
+  <p>No applicants have applied for this job yet.</p>
+<% } else { %>
+  <table border="1" cellpadding="8">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Contact</th>
+        <th>Resume</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% job.applicants.forEach(applicant => { %>
+        <tr>
+          <td><%= applicant.name %></td>
+          <td><%= applicant.email %></td>
+          <td><%= applicant.contact %></td>
+          <td><a href="<%= applicant.resumepath %>" target="_blank">View Resume</a></td>
+        </tr>
+      <% }); %>
+    </tbody>
+  </table>
+<% } %>
+
+<%- include('../partials/footer') %>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create New Job</title>
+</head>
+<body>
+  <h1>Create a New Job Posting</h1>
+  <form action="/jobs" method="POST">
+    <label>Job Category:</label>
+    <input type="text" name="jobcategory" required><br>
+
+    <label>Job Designation:</label>
+    <input type="text" name="jobdegination" required><br>
+
+    <label>Job Location:</label>
+    <input type="text" name="joblocation" required><br>
+
+    <label>Company Name:</label>
+    <input type="text" name="companyname" required><br>
+
+    <label>Salary:</label>
+    <input type="text" name="salary" required><br>
+
+    <label>Apply By (Date):</label>
+    <input type="date" name="applyby" required><br>
+
+    <label>Skills Required (comma separated):</label>
+    <input type="text" name="skillsrequired" required><br>
+
+    <label>Number of Openings:</label>
+    <input type="number" name="numberofopenings" required><br>
+
+    <button type="submit">Create Job</button>
+  </form>
+</body>
+</html>

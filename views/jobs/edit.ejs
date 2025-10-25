@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Job</title>
+</head>
+<body>
+  <h1>Edit Job Posting</h1>
+  <form action="/jobs/<%= job.id %>" method="POST">
+    <label>Job Category:</label>
+    <input type="text" name="jobcategory" value="<%= job.jobcategory %>" required><br>
+
+    <label>Job Designation:</label>
+    <input type="text" name="jobdegination" value="<%= job.jobdegination %>" required><br>
+
+    <label>Job Location:</label>
+    <input type="text" name="joblocation" value="<%= job.joblocation %>" required><br>
+
+    <label>Company Name:</label>
+    <input type="text" name="companyname" value="<%= job.companyname %>" required><br>
+
+    <label>Salary:</label>
+    <input type="text" name="salary" value="<%= job.salary %>" required><br>
+
+    <label>Apply By (Date):</label>
+    <input type="date" name="applyby" value="<%= job.applyby %>" required><br>
+
+    <label>Skills Required (comma separated):</label>
+    <input type="text" name="skillsrequired" value="<%= job.skillsrequired.join(', ') %>" required><br>
+
+    <label>Number of Openings:</label>
+    <input type="number" name="numberofopenings" value="<%= job.numberofopenings %>" required><br>
+
+    <button type="submit">Update Job</button>
+  </form>
+</body>
+</html>
